@@ -4,5 +4,6 @@ When the user taps on one card, that specific card opens and displays additional
 
 <img src="https://github.com/PaoloCaldera-jetpackCompose/italianPlacesMonth/blob/9dbd42bdd57229b728bf8071f3fd00bbef74b9cb/wiki/MainActivity_1.png" alt="Cards Closed" width="250"/>
 <img src="https://github.com/PaoloCaldera-jetpackCompose/italianPlacesMonth/blob/9dbd42bdd57229b728bf8071f3fd00bbef74b9cb/wiki/MainActivity_2.png" alt="Card Opened" width="250"/>
+<br><br>
 
 If the user taps an open card, the card restores its original state and returns closed.
